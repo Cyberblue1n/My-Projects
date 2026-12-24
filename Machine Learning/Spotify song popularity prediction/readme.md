@@ -6,6 +6,9 @@
 ### Project Overview
 Developed a Machine Learning-based prediction system to estimate a Spotify song's popularity using its audio characteristics and metadata. The system analyzes various musical features to predict how popular a song could become, helping musicians and artists gain insights into a track's potential performance before its release.
 
+### Project Objective
+The primary objective is to help musicians, independent artists, and music producers explore the potential popularity of a song based on its musical characteristics before releasing it on streaming platforms.
+
 ### Dataset & Features
 - Used a dataset containing approximately **114,000 rows and 20 columns**.
 - Analyzed several audio features, including:
@@ -33,6 +36,5 @@ Implemented and evaluated four machine learning algorithms:
 - Developed an interactive web application that allows users to input song characteristics and receive predicted popularity scores.
 - Enabled users to experiment with different audio features to understand how they relate to predicted song popularity.
 
-### Project Objective
-The primary objective is to help musicians, independent artists, and music producers explore the potential popularity of a song based on its musical characteristics before releasing it on streaming platforms.
+
 
